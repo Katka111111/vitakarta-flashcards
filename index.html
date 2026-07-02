@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kartičky – VITAKARTA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="kontejner">
+  <h1>Kartičky VITAKARTA</h1>
+  <p class="podnadpis" id="podnadpis-kolo">Kolo 1 · Procvič si pojmy z manuálu aplikace VITAKARTA</p>
+
+  <div class="progress-radek">
+    <span id="progress-text">Karta 1 z 26</span>
+    <div class="progress-bar"><div id="progress-vypln" class="progress-vypln"></div></div>
+  </div>
+
+  <div id="scena" class="scena">
+    <div id="karta" class="karta">
+      <div class="karta-strana karta-predni">
+        <img src="images/ozp-logo.png" alt="OZP" class="logo-ozp" onerror="this.style.display='none'">
+        <p id="text-heslo" class="text-heslo"></p>
+        <p class="napoveda-otoceni">Klepnutím kartu otočíš</p>
+      </div>
+      <div class="karta-strana karta-zadni">
+        <p id="text-vysvetleni" class="text-vysvetleni"></p>
+        <p class="napoveda-otoceni">Klepnutím kartu otočíš zpět</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="tlacitka-hodnoceni">
+    <button id="btn-neznam" class="btn btn-neznam">✗ Stále se učím</button>
+    <button id="btn-znam" class="btn btn-znam">✓ Tohle znám</button>
+  </div>
+
+  <div id="souhrn" class="souhrn" hidden>
+    <h2 id="souhrn-nadpis"></h2>
+    <p id="souhrn-text" class="souhrn-text"></p>
+    <div class="souhrn-tlacitka">
+      <button id="btn-dalsi-kolo" class="btn btn-primarni" hidden>Další kolo</button>
+      <button id="btn-restart" class="btn btn-sekundarni">Hrát znovu od začátku</button>
+    </div>
+  </div>
+</div>
+<script src="karticky.js"></script>
+<script src="hra.js"></script>
+</body>
+</html>
